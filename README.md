@@ -1,8 +1,34 @@
-# enterprise-architecture-wa-jobs-platform
-A job seeker applying for a government role sees a few simple steps: choose job conditions, search, select a job, apply and submit details. Behind those steps sits a stack of services, data and infrastructure that has to work together. This project models that stack for a WA Government jobs platform, using a layered enterprise architecture view in ArchiMate-style notation.
+# Enterprise Architecture: WA Government Jobs Platform
 
-The business layer shows the "Apply job" process and the information it uses: job conditions, seeker behaviour and future user details. The application layer shows the Job Application Portal and the services that support the process: job matching, authentication, application form handling, notification, user profile and analytics. The technology layer shows the database, file and web and application servers, web hosting, API integration, secure file storage, and the security and analytics engines that support them.
+> **Type:** Academic coursework, Master of Business Analytics, Edith Cowan University. A conceptual model; not affiliated with, or a description of, any real WA Government system.
 
-Each of the three data items is traced end to end, from business object to application data to the stored file that holds it, so a change in one layer can be followed through to the others.
+## Summary
 
-This is a conceptual coursework model, not the architecture of any real WA Government system. Some mappings, such as which service supports which data and how servers are divided, are design assumptions and are flagged in the documentation.
+A layered architecture view of the "apply for a job" capability on a WA Government jobs platform. It traces a job seeker's steps down through the application services and data that support them to the servers, software and stored files that run them.
+
+![Enhanced architecture diagram](images/wa-jobs-platform-architecture-enhanced.png)
+
+## What's in this repository
+
+| File | Content |
+|------|---------|
+| [`docs/03-enterprise-architecture-wa-jobs-platform.md`](docs/03-enterprise-architecture-wa-jobs-platform.md) | Full description, service and technology tables, traceability, and a change log from the submitted version |
+| `images/wa-jobs-platform-architecture-enhanced.png` / `.svg` | Enhanced diagram, same layout and icons as the original (editable SVG) |
+| `images/wa-jobs-platform-architecture-enhanced-marked.png` / `.svg` | Same diagram with added elements outlined in orange |
+| `images/wa-jobs-platform-architecture-original.png` | Diagram as originally submitted, kept for comparison |
+
+## Skills demonstrated
+
+Enterprise architecture layering (business, application, technology) · tracing a business process to data and infrastructure · reviewing and improving my own work so that diagram and description stay consistent.
+
+## Limitations
+
+A single-capability, simplified view. Some mappings are design assumptions, flagged in the document. Not validated with stakeholders.
+
+## Use of AI tools
+
+*(Add your declaration here if required by your institution.)*
+
+## Author
+
+Summer (Hong Ha Nhi) Nguyen · Perth, WA · [LinkedIn](https://www.linkedin.com/in/summer-nguyen92)

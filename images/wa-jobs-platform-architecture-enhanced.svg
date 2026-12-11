@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1370" height="1690" viewBox="0 0 1370 1690">
+<defs>
+<marker id="open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#333" stroke-width="1.2"/></marker>
+<marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto"><path d="M1,1 L11,6 L1,11 Z" fill="#fff" stroke="#333" stroke-width="1.2"/></marker>
+<marker id="fill" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1,1 L9,5 L1,9 Z" fill="#333"/></marker>
+</defs>
+<rect width="1370" height="1690" fill="#fff"/>
+<text x="685.0" y="32.6" font-family="Liberation Sans, Arial, sans-serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#111"><tspan x="685.0" dy="0.0">WA Government Jobs Platform: “Apply for a Job” – Enhanced Architecture View</tspan></text>
+<rect x="330" y="60" width="190" height="60" rx="4" fill="#ffffb5" stroke="#a3a35a" stroke-width="1.1"/>
+<text x="419.0" y="94.2" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111"><tspan x="419.0" dy="0.0">Job Seeker</tspan></text>
+<g transform="translate(498,65)" fill="none" stroke="#333" stroke-width="1"><circle cx="8" cy="3" r="2.4"/><path d="M8 5.4V10M3.5 7H12.5M8 10L4.5 15M8 10L11.5 15"/></g>
+<rect x="640" y="60" width="240" height="60" rx="18" fill="#ffffb5" stroke="#a3a35a" stroke-width="1.1"/>
+<text x="754.0" y="94.2" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111"><tspan x="754.0" dy="0.0">Government job seeking</tspan></text>
+<g transform="translate(858,65)" fill="none" stroke="#333" stroke-width="1"><rect x="0.5" y="3.5" width="15" height="9" rx="4.5"/></g>
+<path d="M520,90 L640,90" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#open)"/>
+<circle cx="520" cy="90" r="3.4" fill="#333"/>
+<rect x="640" y="170" width="240" height="64" rx="18" fill="#ffffb5" stroke="#a3a35a" stroke-width="1.1"/>
+<text x="754.0" y="206.2" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111"><tspan x="754.0" dy="0.0">WA Government Job Supply</tspan></text>
+<g transform="translate(858,175)" fill="none" stroke="#333" stroke-width="1"><rect x="0.5" y="3.5" width="15" height="9" rx="4.5"/></g>
+<path d="M760,170 L760,120" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#tri)"/>
+<rect x="190" y="280" width="980" height="260" rx="10" fill="#ffffb5" stroke="#a3a35a" stroke-width="1.1"/>
+<text x="674.0" y="414.2" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111"><tspan x="674.0" dy="0.0"></tspan></text>
+<g transform="translate(1148,285)" fill="none" stroke="#333" stroke-width="1"><path d="M1 13L8 3L15 13L8 9.5Z"/></g>
+<text x="680" y="302.9" font-family="Liberation Sans, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#111"><tspan x="680" dy="0.0">Apply job</tspan></text>
+<path d="M760,280 L760,234" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#tri)"/>
+<rect x="20" y="338" width="150" height="70" rx="12" fill="#ffffb5" stroke="#a3a35a" stroke-width="1.1"/>
+<text x="89.0" y="370.0" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111"><tspan x="89.0" dy="0.0">WA Government</tspan><tspan x="89.0" dy="14.4">Jobs platform</tspan></text>
+<g transform="translate(148,343)" fill="none" stroke="#333" stroke-width="1"><path d="M0.5 8H7"/><circle cx="11" cy="8" r="4"/></g>
+<path d="M170,373 L215,373" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#open)"/>
+<rect x="215" y="340" width="150" height="58" rx="14" fill="#ffffb5" stroke="#a3a35a" stroke-width="1.1"/>
+<text x="284.0" y="366.0" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111"><tspan x="284.0" dy="0.0">Select job</tspan><tspan x="284.0" dy="14.4">conditions</tspan></text>
+<g transform="translate(343,345)" fill="none" stroke="#333" stroke-width="1"><path d="M1 5H9V2L15 8L9 14V11H1Z"/></g>
+<circle cx="440" cy="369" r="9" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<rect x="330" y="450" width="150" height="56" rx="14" fill="#ffffb5" stroke="#a3a35a" stroke-width="1.1"/>
+<text x="399.0" y="482.2" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111"><tspan x="399.0" dy="0.0">Click “Search”</tspan></text>
+<g transform="translate(458,455)" fill="none" stroke="#333" stroke-width="1"><path d="M1 5H9V2L15 8L9 14V11H1Z"/></g>
+<rect x="480" y="340" width="150" height="58" rx="14" fill="#ffffb5" stroke="#a3a35a" stroke-width="1.1"/>
+<text x="549.0" y="373.2" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111"><tspan x="549.0" dy="0.0">Select job</tspan></text>
+<g transform="translate(608,345)" fill="none" stroke="#333" stroke-width="1"><path d="M1 5H9V2L15 8L9 14V11H1Z"/></g>
+<rect x="680" y="340" width="170" height="58" rx="14" fill="#ffffb5" stroke="#a3a35a" stroke-width="1.1"/>
+<text x="759.0" y="366.0" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111"><tspan x="759.0" dy="0.0">Click “Apply</tspan><tspan x="759.0" dy="14.4">for this job”</tspan></text>
+<g transform="translate(828,345)" fill="none" stroke="#333" stroke-width="1"><path d="M1 5H9V2L15 8L9 14V11H1Z"/></g>
+<rect x="890" y="340" width="170" height="58" rx="14" fill="#ffffb5" stroke="#a3a35a" stroke-width="1.1"/>
+<text x="969.0" y="366.0" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111"><tspan x="969.0" dy="0.0">Fill in required</tspan><tspan x="969.0" dy="14.4">details</tspan></text>
+<g transform="translate(1038,345)" fill="none" stroke="#333" stroke-width="1"><path d="M1 5H9V2L15 8L9 14V11H1Z"/></g>
+<rect x="1200" y="340" width="140" height="58" rx="24" fill="#ffffb5" stroke="#a3a35a" stroke-width="1.1"/>
+<text x="1264.0" y="366.0" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111"><tspan x="1264.0" dy="0.0">Job application</tspan><tspan x="1264.0" dy="14.4">submitted</tspan></text>
+<g transform="translate(1318,345)" fill="none" stroke="#333" stroke-width="1"><path d="M1 3H10Q15.5 8 10 13H1Q5 8 1 3Z"/></g>
+<path d="M290,398 L290,478 L330,478" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#fill)"/>
+<path d="M440,450 L440,378" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#fill)"/>
+<path d="M431,369 L365,369" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#fill)"/>
+<path d="M449,369 L480,369" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#fill)"/>
+<path d="M630,369 L680,369" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#fill)"/>
+<path d="M850,369 L890,369" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#fill)"/>
+<path d="M1060,369 L1200,369" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#fill)"/>
+<rect x="155" y="630" width="190" height="54" rx="4" fill="#ffffb5" stroke="#a3a35a" stroke-width="1.1"/>
+<text x="244.0" y="661.2" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111"><tspan x="244.0" dy="0.0">Job condition list</tspan></text>
+<g transform="translate(323,635)" fill="none" stroke="#333" stroke-width="1"><rect x="1" y="2" width="14" height="12"/><path d="M1 6H15"/></g>
+<rect x="460" y="630" width="190" height="54" rx="4" fill="#ffffb5" stroke="#a3a35a" stroke-width="1.1"/>
+<text x="549.0" y="661.2" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111"><tspan x="549.0" dy="0.0">Seeker behaviour</tspan></text>
+<g transform="translate(628,635)" fill="none" stroke="#333" stroke-width="1"><rect x="1" y="2" width="14" height="12"/><path d="M1 6H15"/></g>
+<rect x="880" y="630" width="190" height="54" rx="4" fill="#ffffb5" stroke="#a3a35a" stroke-width="1.1"/>
+<text x="969.0" y="661.2" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111"><tspan x="969.0" dy="0.0">Future user details</tspan></text>
+<g transform="translate(1048,635)" fill="none" stroke="#333" stroke-width="1"><rect x="1" y="2" width="14" height="12"/><path d="M1 6H15"/></g>
+<path d="M240,398 L240,630" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M555,398 L555,630" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M975,398 L975,630" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<rect x="150" y="740" width="200" height="56" rx="4" fill="#b5ffff" stroke="#58a5ad" stroke-width="1.1"/>
+<text x="244.0" y="772.2" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111"><tspan x="244.0" dy="0.0">Job condition data</tspan></text>
+<g transform="translate(328,745)" fill="none" stroke="#333" stroke-width="1"><rect x="1" y="2" width="14" height="12"/><path d="M1 6H15"/></g>
+<path d="M250,740 L250,684" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#tri)"/>
+<rect x="455" y="740" width="200" height="56" rx="4" fill="#b5ffff" stroke="#58a5ad" stroke-width="1.1"/>
+<text x="549.0" y="772.2" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111"><tspan x="549.0" dy="0.0">Seeker behaviour data</tspan></text>
+<g transform="translate(633,745)" fill="none" stroke="#333" stroke-width="1"><rect x="1" y="2" width="14" height="12"/><path d="M1 6H15"/></g>
+<path d="M555,740 L555,684" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#tri)"/>
+<rect x="875" y="740" width="200" height="56" rx="4" fill="#b5ffff" stroke="#58a5ad" stroke-width="1.1"/>
+<text x="969.0" y="772.2" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111"><tspan x="969.0" dy="0.0">Future user details data</tspan></text>
+<g transform="translate(1053,745)" fill="none" stroke="#333" stroke-width="1"><rect x="1" y="2" width="14" height="12"/><path d="M1 6H15"/></g>
+<path d="M975,740 L975,684" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#tri)"/>
+<rect x="150" y="860" width="1020" height="130" rx="6" fill="#b5ffff" stroke="#58a5ad" stroke-width="1.1"/>
+<text x="654.0" y="929.2" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111"><tspan x="654.0" dy="0.0"></tspan></text>
+<g transform="translate(1148,865)" fill="none" stroke="#333" stroke-width="1"><rect x="4" y="2" width="11" height="12"/><rect x="1" y="4.5" width="6" height="2.6" fill="#fff"/><rect x="1" y="9" width="6" height="2.6" fill="#fff"/></g>
+<text x="660" y="881.5" font-family="Liberation Sans, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111"><tspan x="660" dy="0.0">Job Application Portal (application component)</tspan></text>
+<path d="M250,1060 L250,796" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#tri)"/>
+<path d="M555,1060 L555,796" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#tri)"/>
+<path d="M975,1060 L975,796" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#tri)"/>
+<rect x="270" y="900" width="108" height="70" rx="14" fill="#b5ffff" stroke="#58a5ad" stroke-width="1.1"/>
+<text x="318.0" y="939.2" font-family="Liberation Sans, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111"><tspan x="318.0" dy="0.0">Job matching</tspan><tspan x="318.0" dy="13.2">service</tspan></text>
+<g transform="translate(356,905)" fill="none" stroke="#333" stroke-width="1"><rect x="0.5" y="3.5" width="15" height="9" rx="4.5"/></g>
+<rect x="386" y="900" width="108" height="70" rx="14" fill="#b5ffff" stroke="#58a5ad" stroke-width="1.1"/>
+<text x="434.0" y="939.2" font-family="Liberation Sans, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111"><tspan x="434.0" dy="0.0">Authentication</tspan><tspan x="434.0" dy="13.2">service</tspan></text>
+<g transform="translate(472,905)" fill="none" stroke="#333" stroke-width="1"><rect x="0.5" y="3.5" width="15" height="9" rx="4.5"/></g>
+<rect x="580" y="900" width="108" height="70" rx="14" fill="#b5ffff" stroke="#58a5ad" stroke-width="1.1"/>
+<text x="628.0" y="939.2" font-family="Liberation Sans, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111"><tspan x="628.0" dy="0.0">Analytics</tspan><tspan x="628.0" dy="13.2">Service</tspan></text>
+<g transform="translate(666,905)" fill="none" stroke="#333" stroke-width="1"><rect x="0.5" y="3.5" width="15" height="9" rx="4.5"/></g>
+<rect x="696" y="900" width="108" height="70" rx="14" fill="#b5ffff" stroke="#58a5ad" stroke-width="1.1"/>
+<text x="744.0" y="939.2" font-family="Liberation Sans, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111"><tspan x="744.0" dy="0.0">Application form</tspan><tspan x="744.0" dy="13.2">handling service</tspan></text>
+<g transform="translate(782,905)" fill="none" stroke="#333" stroke-width="1"><rect x="0.5" y="3.5" width="15" height="9" rx="4.5"/></g>
+<rect x="812" y="900" width="108" height="70" rx="14" fill="#b5ffff" stroke="#58a5ad" stroke-width="1.1"/>
+<text x="860.0" y="939.2" font-family="Liberation Sans, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111"><tspan x="860.0" dy="0.0">Notification</tspan><tspan x="860.0" dy="13.2">service</tspan></text>
+<g transform="translate(898,905)" fill="none" stroke="#333" stroke-width="1"><rect x="0.5" y="3.5" width="15" height="9" rx="4.5"/></g>
+<rect x="1000" y="900" width="108" height="70" rx="14" fill="#b5ffff" stroke="#58a5ad" stroke-width="1.1"/>
+<text x="1048.0" y="939.2" font-family="Liberation Sans, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#111"><tspan x="1048.0" dy="0.0">User Profile</tspan><tspan x="1048.0" dy="13.2">Service</tspan></text>
+<g transform="translate(1086,905)" fill="none" stroke="#333" stroke-width="1"><rect x="0.5" y="3.5" width="15" height="9" rx="4.5"/></g>
+<path d="M324,900 L324,796" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="2 3" marker-end="url(#open)"/>
+<path d="M634,900 L634,796" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="2 3" marker-end="url(#open)"/>
+<path d="M1054,900 L1054,796" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="2 3" marker-end="url(#open)"/>
+<path d="M750,900 L750,830 L905,830 L905,796" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="2 3" marker-end="url(#open)"/>
+<rect x="1200" y="885" width="150" height="70" rx="22" fill="#b5ffff" stroke="#58a5ad" stroke-width="1.1"/>
+<text x="1269.0" y="917.0" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111"><tspan x="1269.0" dy="0.0">Job Application</tspan><tspan x="1269.0" dy="14.4">Service</tspan></text>
+<g transform="translate(1328,890)" fill="none" stroke="#333" stroke-width="1"><rect x="0.5" y="3.5" width="15" height="9" rx="4.5"/></g>
+<path d="M1170,920 L1200,920" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#tri)"/>
+<rect x="150" y="1060" width="200" height="56" rx="4" fill="#c9e7b7" stroke="#78a061" stroke-width="1.1"/>
+<text x="244.0" y="1085.0" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111"><tspan x="244.0" dy="0.0">Job condition</tspan><tspan x="244.0" dy="14.4">option file</tspan></text>
+<g transform="translate(328,1065)" fill="none" stroke="#333" stroke-width="1"><path d="M2.5 1H10.5L14 4.5V15H2.5ZM10.5 1V4.5H14"/></g>
+<rect x="455" y="1060" width="200" height="56" rx="4" fill="#c9e7b7" stroke="#78a061" stroke-width="1.1"/>
+<text x="549.0" y="1085.0" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111"><tspan x="549.0" dy="0.0">Seeker behaviour</tspan><tspan x="549.0" dy="14.4">file</tspan></text>
+<g transform="translate(633,1065)" fill="none" stroke="#333" stroke-width="1"><path d="M2.5 1H10.5L14 4.5V15H2.5ZM10.5 1V4.5H14"/></g>
+<rect x="875" y="1060" width="200" height="56" rx="4" fill="#c9e7b7" stroke="#78a061" stroke-width="1.1"/>
+<text x="969.0" y="1085.0" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111"><tspan x="969.0" dy="0.0">Future user</tspan><tspan x="969.0" dy="14.4">details file</tspan></text>
+<g transform="translate(1053,1065)" fill="none" stroke="#333" stroke-width="1"><path d="M2.5 1H10.5L14 4.5V15H2.5ZM10.5 1V4.5H14"/></g>
+<rect x="150" y="1160" width="450" height="130" rx="3" fill="#c9e7b7" stroke="#78a061" stroke-width="1.1"/>
+<text x="369.0" y="1229.2" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111"><tspan x="369.0" dy="0.0"></tspan></text>
+<g transform="translate(578,1165)" fill="none" stroke="#333" stroke-width="1"><path d="M1 5H11V14H1ZM1 5L5 1H15L11 5M11 14L15 10V1"/></g>
+<text x="225" y="1181.5" font-family="Liberation Sans, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111"><tspan x="225" dy="0.0">Database server</tspan></text>
+<rect x="165" y="1195" width="150" height="70" rx="3" fill="#c9e7b7" stroke="#78a061" stroke-width="1.1"/>
+<text x="234.0" y="1234.2" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111"><tspan x="234.0" dy="0.0">Server</tspan></text>
+<g transform="translate(293,1200)" fill="none" stroke="#333" stroke-width="1"><rect x="1" y="2" width="14" height="9"/><path d="M8 11V14M4.5 14H11.5"/></g>
+<rect x="335" y="1195" width="250" height="70" rx="3" fill="#c9e7b7" stroke="#78a061" stroke-width="1.1"/>
+<text x="454.0" y="1227.0" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111"><tspan x="454.0" dy="0.0">Database management</tspan><tspan x="454.0" dy="14.4">(DBMS)</tspan></text>
+<g transform="translate(563,1200)" fill="none" stroke="#333" stroke-width="1"><circle cx="9" cy="8" r="6"/><circle cx="4.5" cy="4.5" r="3" fill="#fff"/></g>
+<rect x="640" y="1160" width="450" height="130" rx="3" fill="#c9e7b7" stroke="#78a061" stroke-width="1.1"/>
+<text x="859.0" y="1229.2" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111"><tspan x="859.0" dy="0.0"></tspan></text>
+<g transform="translate(1068,1165)" fill="none" stroke="#333" stroke-width="1"><path d="M1 5H11V14H1ZM1 5L5 1H15L11 5M11 14L15 10V1"/></g>
+<text x="715" y="1181.5" font-family="Liberation Sans, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111"><tspan x="715" dy="0.0">File server</tspan></text>
+<rect x="655" y="1195" width="150" height="70" rx="3" fill="#c9e7b7" stroke="#78a061" stroke-width="1.1"/>
+<text x="724.0" y="1234.2" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111"><tspan x="724.0" dy="0.0">Server</tspan></text>
+<g transform="translate(783,1200)" fill="none" stroke="#333" stroke-width="1"><rect x="1" y="2" width="14" height="9"/><path d="M8 11V14M4.5 14H11.5"/></g>
+<rect x="825" y="1195" width="250" height="70" rx="3" fill="#c9e7b7" stroke="#78a061" stroke-width="1.1"/>
+<text x="944.0" y="1234.2" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111"><tspan x="944.0" dy="0.0">Secure file storage</tspan></text>
+<g transform="translate(1053,1200)" fill="none" stroke="#333" stroke-width="1"><circle cx="9" cy="8" r="6"/><circle cx="4.5" cy="4.5" r="3" fill="#fff"/></g>
+<path d="M250,1116 L250,1160" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M555,1116 L555,1160" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<path d="M975,1116 L975,1160" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<rect x="150" y="1308" width="940" height="30" rx="3" fill="#c9e7b7" stroke="#78a061" stroke-width="1.1"/>
+<text x="614.0" y="1327.2" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111"><tspan x="614.0" dy="0.0">Security engine and Analytics engine (support the application, database and file servers)</tspan></text>
+<g transform="translate(1068,1313)" fill="none" stroke="#333" stroke-width="1"><circle cx="9" cy="8" r="6"/><circle cx="4.5" cy="4.5" r="3" fill="#fff"/></g>
+<path d="M375,1308 L375,1290" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#open)"/>
+<path d="M865,1308 L865,1290" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#open)"/>
+<path d="M865,1338 L865,1362" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#open)"/>
+<rect x="640" y="1362" width="450" height="130" rx="3" fill="#c9e7b7" stroke="#78a061" stroke-width="1.1"/>
+<text x="859.0" y="1431.2" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111"><tspan x="859.0" dy="0.0"></tspan></text>
+<g transform="translate(1068,1367)" fill="none" stroke="#333" stroke-width="1"><path d="M1 5H11V14H1ZM1 5L5 1H15L11 5M11 14L15 10V1"/></g>
+<text x="740" y="1383.5" font-family="Liberation Sans, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111"><tspan x="740" dy="0.0">Web and application server</tspan></text>
+<rect x="655" y="1397" width="120" height="70" rx="3" fill="#c9e7b7" stroke="#78a061" stroke-width="1.1"/>
+<text x="709.0" y="1436.2" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111"><tspan x="709.0" dy="0.0">Server</tspan></text>
+<g transform="translate(753,1402)" fill="none" stroke="#333" stroke-width="1"><rect x="1" y="2" width="14" height="9"/><path d="M8 11V14M4.5 14H11.5"/></g>
+<rect x="785" y="1397" width="140" height="70" rx="3" fill="#c9e7b7" stroke="#78a061" stroke-width="1.1"/>
+<text x="849.0" y="1436.2" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111"><tspan x="849.0" dy="0.0">Web hosting</tspan></text>
+<g transform="translate(903,1402)" fill="none" stroke="#333" stroke-width="1"><circle cx="9" cy="8" r="6"/><circle cx="4.5" cy="4.5" r="3" fill="#fff"/></g>
+<rect x="935" y="1397" width="140" height="70" rx="3" fill="#c9e7b7" stroke="#78a061" stroke-width="1.1"/>
+<text x="999.0" y="1436.2" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111"><tspan x="999.0" dy="0.0">API integration</tspan></text>
+<g transform="translate(1053,1402)" fill="none" stroke="#333" stroke-width="1"><circle cx="9" cy="8" r="6"/><circle cx="4.5" cy="4.5" r="3" fill="#fff"/></g>
+<rect x="250" y="1397" width="200" height="70" rx="20" fill="#c9e7b7" stroke="#78a061" stroke-width="1.1"/>
+<text x="344.0" y="1436.2" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111"><tspan x="344.0" dy="0.0">Technology Service</tspan></text>
+<g transform="translate(428,1402)" fill="none" stroke="#333" stroke-width="1"><rect x="0.5" y="3.5" width="15" height="9" rx="4.5"/></g>
+<path d="M640,1432 L450,1432" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#tri)"/>
+<rect x="10" y="1520" width="1350" height="150" fill="#fafafa" stroke="#bbb"/>
+<text x="24" y="1542.2" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="start" fill="#666"><tspan x="24" dy="0.0">LEGEND</tspan></text>
+<rect x="30" y="1552" width="26" height="16" fill="#ffffb5" stroke="#a3a35a"/>
+<text x="64" y="1564.2" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#111"><tspan x="64" dy="0.0">Business layer</tspan></text>
+<rect x="190" y="1552" width="26" height="16" fill="#b5ffff" stroke="#58a5ad"/>
+<text x="224" y="1564.2" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#111"><tspan x="224" dy="0.0">Application layer</tspan></text>
+<rect x="370" y="1552" width="26" height="16" fill="#c9e7b7" stroke="#78a061"/>
+<text x="404" y="1564.2" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#111"><tspan x="404" dy="0.0">Technology layer</tspan></text>
+<path d="M30,1600 L80,1600" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#open)"/>
+<circle cx="30" cy="1600" r="3.4" fill="#333"/>
+<text x="90" y="1604.2" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#111"><tspan x="90" dy="0.0">assignment</tspan></text>
+<path d="M200,1600 L250,1600" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#tri)"/>
+<text x="260" y="1604.2" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#111"><tspan x="260" dy="0.0">realisation</tspan></text>
+<path d="M370,1600 L420,1600" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<text x="430" y="1604.2" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#111"><tspan x="430" dy="0.0">dashed arrow from process step: access to object</tspan></text>
+<path d="M740,1600 L790,1600" fill="none" stroke="#333" stroke-width="1.2" stroke-dasharray="2 3" marker-end="url(#open)"/>
+<text x="800" y="1604.2" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#111"><tspan x="800" dy="0.0">service accesses data</tspan></text>
+<path d="M960,1600 L1010,1600" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#fill)"/>
+<text x="1020" y="1604.2" font-family="Liberation Sans, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#111"><tspan x="1020" dy="0.0">flow between steps</tspan></text>
+<g transform="translate(30,1627)" fill="none" stroke="#333" stroke-width="1"><circle cx="8" cy="3" r="2.4"/><path d="M8 5.4V10M3.5 7H12.5M8 10L4.5 15M8 10L11.5 15"/></g>
+<text x="52" y="1639.8" font-family="Liberation Sans, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#111"><tspan x="52" dy="0.0">actor</tspan></text>
+<g transform="translate(138,1627)" fill="none" stroke="#333" stroke-width="1"><rect x="0.5" y="3.5" width="15" height="9" rx="4.5"/></g>
+<text x="160" y="1639.8" font-family="Liberation Sans, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#111"><tspan x="160" dy="0.0">service</tspan></text>
+<g transform="translate(246,1627)" fill="none" stroke="#333" stroke-width="1"><path d="M0.5 8H7"/><circle cx="11" cy="8" r="4"/></g>
+<text x="268" y="1639.8" font-family="Liberation Sans, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#111"><tspan x="268" dy="0.0">interface</tspan></text>
+<g transform="translate(354,1627)" fill="none" stroke="#333" stroke-width="1"><path d="M1 13L8 3L15 13L8 9.5Z"/></g>
+<text x="376" y="1639.8" font-family="Liberation Sans, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#111"><tspan x="376" dy="0.0">function</tspan></text>
+<g transform="translate(462,1627)" fill="none" stroke="#333" stroke-width="1"><path d="M1 5H9V2L15 8L9 14V11H1Z"/></g>
+<text x="484" y="1639.8" font-family="Liberation Sans, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#111"><tspan x="484" dy="0.0">process</tspan></text>
+<g transform="translate(570,1627)" fill="none" stroke="#333" stroke-width="1"><path d="M1 3H10Q15.5 8 10 13H1Q5 8 1 3Z"/></g>
+<text x="592" y="1639.8" font-family="Liberation Sans, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#111"><tspan x="592" dy="0.0">event</tspan></text>
+<g transform="translate(678,1627)" fill="none" stroke="#333" stroke-width="1"><rect x="1" y="2" width="14" height="12"/><path d="M1 6H15"/></g>
+<text x="700" y="1639.8" font-family="Liberation Sans, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#111"><tspan x="700" dy="0.0">object</tspan></text>
+<g transform="translate(786,1627)" fill="none" stroke="#333" stroke-width="1"><rect x="4" y="2" width="11" height="12"/><rect x="1" y="4.5" width="6" height="2.6" fill="#fff"/><rect x="1" y="9" width="6" height="2.6" fill="#fff"/></g>
+<text x="808" y="1639.8" font-family="Liberation Sans, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#111"><tspan x="808" dy="0.0">component</tspan></text>
+<g transform="translate(894,1627)" fill="none" stroke="#333" stroke-width="1"><path d="M1 5H11V14H1ZM1 5L5 1H15L11 5M11 14L15 10V1"/></g>
+<text x="916" y="1639.8" font-family="Liberation Sans, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#111"><tspan x="916" dy="0.0">node</tspan></text>
+<g transform="translate(1002,1627)" fill="none" stroke="#333" stroke-width="1"><rect x="1" y="2" width="14" height="9"/><path d="M8 11V14M4.5 14H11.5"/></g>
+<text x="1024" y="1639.8" font-family="Liberation Sans, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#111"><tspan x="1024" dy="0.0">device</tspan></text>
+<g transform="translate(1110,1627)" fill="none" stroke="#333" stroke-width="1"><circle cx="9" cy="8" r="6"/><circle cx="4.5" cy="4.5" r="3" fill="#fff"/></g>
+<text x="1132" y="1639.8" font-family="Liberation Sans, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#111"><tspan x="1132" dy="0.0">system software</tspan></text>
+<g transform="translate(1218,1627)" fill="none" stroke="#333" stroke-width="1"><path d="M2.5 1H10.5L14 4.5V15H2.5ZM10.5 1V4.5H14"/></g>
+<text x="1240" y="1639.8" font-family="Liberation Sans, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#111"><tspan x="1240" dy="0.0">artifact</tspan></text>
+<text x="24" y="1663.8" font-family="Liberation Sans, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#555"><tspan x="24" dy="0.0">Notation: ArchiMate-style layered view, simplified. Mapping of services to data objects and artifacts to nodes is a design assumption.</tspan></text>
+</svg>
