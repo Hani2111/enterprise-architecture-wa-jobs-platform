@@ -25,9 +25,9 @@ Enterprise architecture layering (business, application, technology) · tracing 
 
 A single-capability, simplified view. Some mappings are design assumptions, flagged in the document. Not validated with stakeholders.
 
-## Use of AI tools
+## Use of tools
 
-*(Add your declaration here if required by your institution.)*
+ArchiMate for drawing processes and layers 
 
 ## Author
 
